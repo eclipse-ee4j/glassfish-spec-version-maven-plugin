@@ -34,7 +34,7 @@ pipeline {
         maven 'apache-maven-latest'
       }
       steps {
-        sh 'mvn clean install -Pstaging --batch-mode -Dorg.slf4j.simpleLogger.log.org.apache.maven.cli.transfer.Slf4jMavenTransferListener=warn'
+        sh './mvnw clean install --batch-mode -Dorg.slf4j.simpleLogger.log.org.apache.maven.cli.transfer.Slf4jMavenTransferListener=warn'
         junit testResults: '**/target/surefire-reports/*.xml', allowEmptyResults: true
       }
     }

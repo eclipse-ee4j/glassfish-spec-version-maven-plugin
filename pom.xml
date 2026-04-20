@@ -91,7 +91,7 @@
     </issueManagement>
 
     <properties>
-        <maven.version>3.9.14</maven.version>
+        <maven.version>3.9.15</maven.version>
         <release.arguments />
     </properties>
 
@@ -222,10 +222,13 @@
                     <configuration>
                         <scm>git</scm>
                         <scmOnly>true</scmOnly>
+                        <ignoreYear>true</ignoreYear>
                         <exclude>
                             <pattern>/LICENSE</pattern>
                             <pattern>/CONTRIBUTING.md</pattern>
                             <pattern>/README.md</pattern>
+                            <pattern>/mvnw</pattern>
+                            <pattern>/mvnw.bat</pattern>
                         </exclude>
                     </configuration>
                 </plugin>
